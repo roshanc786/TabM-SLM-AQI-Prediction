@@ -1,0 +1,3 @@
+Model,Imputation,RMSE,MAE,R2
+TabM,Median,60.6101,20.1336,0.7994
+TabM,SLM,68.102,22.9849,0.7467

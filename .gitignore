@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (raw CSVs — don't commit large files)
+data/raw/*.csv
+data/processed/*.csv
+
+# Model weights
+models/*.pt
+models/*.pth
+
+# Logs
+logs/*.txt
+logs/*.log
+
+# Results (optional — comment out if you want to track)
+# results/*.png
+# results/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
